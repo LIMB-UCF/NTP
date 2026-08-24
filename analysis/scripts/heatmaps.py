@@ -85,7 +85,7 @@ def plot_heatmaps(
         fig.suptitle(main_title, fontsize=TITLE_FONT_SIZE, y=0.98)
 
     fig.supxlabel("Speed (mm/s)", fontsize=GLOBAL_LABEL_FONT_SIZE, y=0.02)
-    fig.supylabel("Force (Δmm)", fontsize=GLOBAL_LABEL_FONT_SIZE, x=0.02, rotation=90)
+    fig.supylabel("Pseudo-Force (Δmm)", fontsize=GLOBAL_LABEL_FONT_SIZE, x=0.02, rotation=90)
 
     gs = gridspec.GridSpec(2, 2, wspace=0.08, hspace=0.18)
 
