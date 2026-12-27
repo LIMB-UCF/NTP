@@ -1,0 +1,8 @@
+{
+  "experiment": "combination_holdout",
+  "seeds": [
+    0,
+    1,
+    2
+  ]
+}

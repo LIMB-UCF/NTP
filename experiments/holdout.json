@@ -1,0 +1,8 @@
+{
+  "experiment": "holdout",
+  "seeds": [
+    0,
+    1,
+    2
+  ]
+}
