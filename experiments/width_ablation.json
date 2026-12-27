@@ -1,0 +1,12 @@
+{
+  "experiment": "width_ablation",
+  "capacities": [
+    100,
+    200,
+    500,
+    1000
+  ],
+  "seeds": [
+    0
+  ]
+}
